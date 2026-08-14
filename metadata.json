@@ -1,0 +1,6 @@
+{
+  "name": "고래 탐험 백과 & 퀴즈 아일랜드",
+  "description": "전 세계 모든 고래의 계통분류학 카탈로그, 3D/사운드 도감, 크기 비교실, 실시간 참여자 랭킹 퀴즈 및 Gemini AI 고래 박사가 결합된 종합 해양 생태 학습 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
